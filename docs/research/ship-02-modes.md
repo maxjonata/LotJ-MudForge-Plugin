@@ -159,7 +159,7 @@ in the activity and how much output is already confirmed:
 1. Workshop (confirmed output exists)
 2. Slicing (space-adjacent: `fakesignal`, `locateship`, ship `slice`)
 3. Medical
-4. Bounty hunting
+4. Bounty hunting (SHIP-06)
 5. Smuggling
 6. Pazaak
 
